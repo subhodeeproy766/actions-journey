@@ -1,0 +1,11 @@
+name: Gated run
+on: push
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run tests
+        run: echo "Testing gated workflow..."
+      - name: Deploy
+        if: github.ref == 'refs/heads/main'
+        run: echo "Deploying"
