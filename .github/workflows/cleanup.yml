@@ -12,4 +12,4 @@ jobs:
           exit 1
       - name: Stop test database
         if: always()
-        run: "db stopping.."
+        run: echo "db stopping.."
