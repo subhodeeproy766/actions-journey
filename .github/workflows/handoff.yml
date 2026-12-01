@@ -12,7 +12,7 @@ jobs:
       - name: Upload report artifact
         uses: actions/upload-artifact@v4
         with:
-          name: build-report
+          name: app-package
           path: app.txt
           retention-days: 5
   verify:
@@ -22,7 +22,7 @@ jobs:
       - name: Download the package
         uses: actions/download-artifact@v4
         with:
-          name: build-report
+          name: app-package
       - name: check if there
         run: test -f app.txt
 
