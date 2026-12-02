@@ -6,6 +6,8 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
+      - name: Create the directory
+        run: mkdir -p ~/.cache/pip
       - name: cache pip downloads
         uses: actions/cache@v4
         with:
