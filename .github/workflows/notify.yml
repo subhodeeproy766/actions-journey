@@ -12,4 +12,4 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Checking "${{ inputs.environment }}"
+      - run: echo "Checking ${{ inputs.environment }}"
