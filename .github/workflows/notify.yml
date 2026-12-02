@@ -13,3 +13,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo "Checking ${{ inputs.environment }}"
+      - run: echo "Checking secrets ${{ secrets.NOTIFY_TOKEN }}"
