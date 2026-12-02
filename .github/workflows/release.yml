@@ -1,0 +1,9 @@
+name: release
+on: push
+jobs:
+  checks:
+    uses: ./.github/workflows/notify.yml
+    with:
+      environment: dev
+    secrets:
+      NOTIFY_TOKEN: ${{ secrets.NOTIFY_TOKEN }}
