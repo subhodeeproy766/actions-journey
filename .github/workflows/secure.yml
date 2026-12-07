@@ -1,7 +1,7 @@
 name: workflow harden
 on: push
 permissions:
-  content: read
+  contents: read
 jobs:
   workflow-harden:
     runs-on: ubuntu-latest
