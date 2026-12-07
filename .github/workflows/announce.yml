@@ -1,0 +1,10 @@
+name: uses previous announce action
+on: push
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/announce
+        with:
+          app-name: pixelpost
