@@ -1,0 +1,16 @@
+name: adding guardrails
+on: push
+concurrency:
+  group: tidy-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  tidy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Repo checkout
+        uses: actions/checkout@v4
+      - name: list files
+        run: |
+          echo "Total files in repo---"
+          find . -type f | wc -l
