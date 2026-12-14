@@ -22,4 +22,4 @@ jobs:
     needs: [build, test]
     steps:
       - name: Print build version
-        run: echo "deploying version ${{ needs.build.outputs.version }}
+        run: echo "deploying version ${{ needs.build.outputs.version }}"
