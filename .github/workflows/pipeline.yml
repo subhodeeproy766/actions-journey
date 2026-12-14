@@ -8,7 +8,7 @@ jobs:
     steps:
       - name: Generate version
         id: set_version
-        run: echo "version=1.0.${GITHUB_RUN_NUMBER}" >> $GITHUB_OUTPUT"
+        run: echo "version=1.0.${GITHUB_RUN_NUMBER}" >> "$GITHUB_OUTPUT"
 
   test:
     runs-on: ubuntu-latest
